@@ -1,0 +1,11 @@
+{
+  "mode": "official",
+  "origin": "https://www.andsonrocha.com.br",
+  "name": "Andson Rocha",
+  "entityType": "Person",
+  "icon": "public/icons/monogram.svg",
+  "portrait": "public/images/profile/FotoParaPerfil.webp",
+  "card": false,
+  "imageAlt": "Andson Rocha — Desenvolvimento Full Stack e UX/UI Design. Tecnologia da Informação, UFERSA.",
+  "background": "#fafafa"
+}

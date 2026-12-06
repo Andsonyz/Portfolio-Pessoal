@@ -209,6 +209,10 @@ Para desenvolvimento local, copie `.env.example` para `.env.local`, preencha pri
 
 Instagram **[@andsonzy](https://www.instagram.com/andsonzy/)** foi acrescentado em `src/data/contacts.ts`, usando ícone monocromático e `ExternalLink`. E-mail, GitHub, LinkedIn, WhatsApp e Discord permanecem.
 
-`public/og-image.png` é uma imagem estável de **1200 × 630 px**, independente do tema, com nome, áreas de atuação, UFERSA e assinatura AR. O favicon AR existente foi preservado. `index.html` contém title, description, canonical, Open Graph e Twitter Card antes de executar JavaScript, sem SSR. Domínio de produção confirmado: **https://andsonrocha.vercel.app/**; imagem absoluta: **https://andsonrocha.vercel.app/og-image.png**.
+`public/og-image.png` é uma imagem estável de **1200 × 630 px**, independente do tema, com nome, áreas de atuação, UFERSA e assinatura AR. O favicon AR existente foi preservado. `index.html` contém title, description, canonical, Open Graph e Twitter Card antes de executar JavaScript, sem SSR. Domínio de produção confirmado: **https://www.andsonrocha.com.br/**; imagem absoluta: **https://www.andsonrocha.com.br/og-image.png**.
 
 No deployment publicado pelo proprietário em 24/10/2026 UTC, a imagem respondeu **HTTP 200**, `Content-Type: image/png`, dimensões 1200 × 630 e acesso sem autenticação. O HTML público mantém os metadados Open Graph e Twitter. Para testar o cartão efetivo, use [Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/) e [LinkedIn Post Inspector](https://www.linkedin.com/post-inspector/) e compartilhe o link no WhatsApp/Discord/Telegram. Serviços mantêm caches independentes; solicite nova inspeção quando necessário. Esses cartões ainda não foram testados diretamente nas plataformas.
+
+## Busca e apresentação
+
+O build agora gera conteúdo estático por rota, ícones compatíveis e metadados de busca/compartilhamento. Consulte [configuração e publicação SEO](docs/seo-publicacao.md). Execute `npm run test:seo` após o build.
