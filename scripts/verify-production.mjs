@@ -56,7 +56,7 @@ try {
   )
   assert.ok(!csp.includes('ws://'))
   const html = await readFile('dist/index.html', 'utf8')
-  assert.ok(html.includes('https://andsonrocha.vercel.app/og-image.png'))
+  assert.ok(html.includes('https://www.andsonrocha.com.br/og-image.png'))
   assert.ok(html.includes('summary_large_image'))
   const ogResponse = await page.request.get('http://127.0.0.1:4173/og-image.png')
   assert.equal(ogResponse.status(), 200)

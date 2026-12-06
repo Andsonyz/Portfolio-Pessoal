@@ -29,3 +29,7 @@ Após publicar, solicitar nova inspeção e acompanhar indexação e erros. Muda
 5. Conferir CSP, hospedagem e cabeçalhos; executar as verificações, revisar as imagens e cadastrar o novo domínio nos buscadores.
 
 Esse padrão requer adoção em cada novo repositório; não monitora projetos futuros automaticamente. A CI impede aceitar alterações com metadados incompletos quando configurada como verificação obrigatória nas regras do repositório.
+
+## Domínio oficial do portfólio
+
+O domínio principal é `https://www.andsonrocha.com.br/`, confirmado pelo proprietário. Cadastre `andsonrocha.com.br` como propriedade de domínio no Search Console, verificando o DNS por TXT. Sitemap: `https://www.andsonrocha.com.br/sitemap.xml`. Na Vercel, confirme que esse domínio serve produção e configure as variantes sem www e andsonrocha.vercel.app para redirecionar ao domínio principal, preservando caminho e consulta. Metadados, canônicos, microdata e sitemap são gerados com o domínio próprio.

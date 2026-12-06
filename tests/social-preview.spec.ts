@@ -4,8 +4,8 @@ import AxeBuilder from '@axe-core/playwright'
 test('metadados estão no HTML inicial e imagem PNG tem dimensões corretas', async ({ request }) => {
   const html = await (await request.get('/')).text()
   expect(html).toContain('property="og:title" content="Andson Rocha | Portfólio"')
-  expect(html).toContain('https://andsonrocha.vercel.app/og-image.png')
-  expect(html).toContain('rel="canonical" href="https://andsonrocha.vercel.app/"')
+  expect(html).toContain('https://www.andsonrocha.com.br/og-image.png')
+  expect(html).toContain('rel="canonical" href="https://www.andsonrocha.com.br/"')
   expect(html).toContain('name="twitter:card" content="summary_large_image"')
   const image = await request.get('/og-image.png')
   expect(image.status()).toBe(200)

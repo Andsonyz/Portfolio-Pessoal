@@ -393,3 +393,9 @@ A remoção recursiva do diretório temporário `.verification/test-results-revi
 - Não foram realizadas publicação em produção, verificação de propriedade no Google/Bing ou solicitação de reindexação. Redirecionamento www do Cloudflare está preparado em `_redirects`; deve ser verificado após a publicação. Status HTTP 404 da hospedagem também depende da validação após publicar; Vite preview não representa esse comportamento fielmente.
 - `npm run lint` e `npm run format:check`: aprovados. Suíte completa com Chromium via `PLAYWRIGHT_CHANNEL=chromium`: 93 aprovados e 3 falhas de tempo. As três verificações passaram nas repetições isoladas: conteúdo mobile/temas (prazo de 90 s), teclado na abertura e ciclo da digitação. A primeira levou 39 s, acima dos 30 s padrão. O canal msedge continua sendo o padrão; a variável permite Chromium neste ambiente.
 - A página 404 estática foi conferida com JavaScript ativo e não é substituída pela aplicação.
+
+## Domínio próprio — 06/12/2026
+
+O proprietário informou andsonrocha.com.br. A consulta HTTP mostrou redirecionamento 308 de https://andsonrocha.com.br/ para https://www.andsonrocha.com.br/, que respondeu 200. A configuração SEO passa a usar https://www.andsonrocha.com.br como origem principal, mantendo a escolha já publicada na hospedagem. O Search Console deve verificar andsonrocha.com.br por DNS, e receber https://www.andsonrocha.com.br/sitemap.xml. O domínio andsonrocha.vercel.app ainda retornou 200 nesta sessão; seu redirecionamento deve ser configurado na Vercel para consolidar a publicação.
+
+Após a atualização de domínio: build e test:seo aprovados; o teste de metadados e dimensões do cartão em Chromium passou. Nenhum layout foi alterado.
