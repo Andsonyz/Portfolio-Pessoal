@@ -37,3 +37,7 @@ Execute `npm run lint`, `npm run build`, `npm test` e `npm run format:check` ap�
 Faça inspeção visual desktop/mobile em ambos os temas ao modificar layout. Verifique navegação móvel, teclado, swipe, foco, zoom, ausência de overflow, animações, pausa, movimento reduzido, arquivos opcionais e erros de console. Não declare testes aprovados sem executá-los.
 
 Atualize README e `docs/validation.md` quando procedimentos ou limitações mudarem. Não mantenha fixtures fictícias no conteúdo de produção.
+
+## Busca e apresentação
+
+Mantenha `seo.config.json`, a pré-renderização por rota, os ícones raster e SVG e os cartões de compartilhamento. Execute `npm run test:seo` após o build. Novas rotas públicas exigem metadados e sitemap; demos e previews devem usar noindex. Consulte `docs/seo-publicacao.md` ao criar ou publicar sites derivados deste projeto.

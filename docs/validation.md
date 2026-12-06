@@ -382,3 +382,14 @@ As evidências incluem carrossel e detalhes com as quatro capas, ausência de co
 Inspeção visual final do build de produção em 390 e 1440 px nos dois temas: quatro capas sem recorte, zero erros de página e sem overflow. Capturas em `.verification/project-preview/`. As quatro URLs locais de imagem retornaram HTTP 200 com `Content-Type: image/webp`. Essas verificações não comprovam publicação na Vercel.
 
 A remoção recursiva do diretório temporário `.verification/test-results-review/.playwright-artifacts-0` foi rejeitada pela revisão automática com `blocked by policy`. Uma limpeza mais restrita foi aceita: somente um trace temporário e os JPEGs de screencast dessa execução, preservando o relatório da falha e os arquivos do projeto. Nenhum push, deploy ou alteração no projeto separado foi executado nesta revisão.
+
+## SEO e apresentação — 06/12/2026
+
+- Build, verificação de tipos e `npm run test:seo`: aprovados. Conteúdo estático por rota, metadados únicos, canônicos, política de indexação, sitemap e dimensões das imagens conferidos.
+- Versões de produção locais verificadas em Chromium e Firefox: celular (390 px), desktop (1440 px), JavaScript ativo e desativado, títulos, ícones, canônicos e navegação. Portfólio também nos temas claro e escuro. Capturas locais em `.verification/seo/` (não versionadas).
+- Cartões de 1200 × 630 e ícones revisados visualmente. A foto original da Iara tem 1050 × 1498; o retrato de busca usa essa resolução, sem ampliação artificial. O cartão do portfólio existente foi preservado por já ter tamanho e qualidade adequados.
+- WebKit não executado: faltam libgtk-4, libgraphene, libharfbuzz-icu, libmanette, libhyphen e libGLESv2 no ambiente. O instalador de pacotes do Cloud não está disponível; Chromium e Firefox funcionaram.
+- O domínio da Iara retornou HTTP 200 nesta sessão. A consulta `site:` dos dois domínios oficiais não trouxe resultados na fonte disponível; isso não comprova ausência em todos os buscadores e não permite afirmar como as miniaturas aparecem em cada serviço.
+- Não foram realizadas publicação em produção, verificação de propriedade no Google/Bing ou solicitação de reindexação. Redirecionamento www do Cloudflare está preparado em `_redirects`; deve ser verificado após a publicação. Status HTTP 404 da hospedagem também depende da validação após publicar; Vite preview não representa esse comportamento fielmente.
+- `npm run lint` e `npm run format:check`: aprovados. Suíte completa com Chromium via `PLAYWRIGHT_CHANNEL=chromium`: 93 aprovados e 3 falhas de tempo. As três verificações passaram nas repetições isoladas: conteúdo mobile/temas (prazo de 90 s), teclado na abertura e ciclo da digitação. A primeira levou 39 s, acima dos 30 s padrão. O canal msedge continua sendo o padrão; a variável permite Chromium neste ambiente.
+- A página 404 estática foi conferida com JavaScript ativo e não é substituída pela aplicação.

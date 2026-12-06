@@ -4,7 +4,9 @@ import { PreferencesContext, useReducedMotion } from '../hooks/usePreferences'
 
 export function PreferencesProvider({ children }: { children: ReactNode }) {
   const [theme, setTheme] = useState<'dark' | 'light'>(() =>
-    document.documentElement.dataset.theme === 'light' ? 'light' : 'dark',
+    typeof document !== 'undefined' && document.documentElement.dataset.theme === 'light'
+      ? 'light'
+      : 'dark',
   )
   const [transitioning, setTransitioning] = useState(false)
   const [paused, setPaused] = useState(false)
